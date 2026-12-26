@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lucky &amp; CC — luckycc</title>
+<meta name="description" content="Personal developer portfolio of Lucky & CC: open-source tools, automation experiments, and small software projects.">
+<style>
+  :root{--bg:#fdf8f1;--ink:#2b2118;--muted:#7a6a5c;--card:#fff;--line:#f0e2d0;--accent:#e8833a;--accent2:#3a7bd5}
+  @media (prefers-color-scheme:dark){:root{--bg:#171310;--ink:#f3e9dc;--muted:#b8a48f;--card:#221b16;--line:#3a2e24;--accent:#f59a54;--accent2:#6ea8e8}}
+  *{box-sizing:border-box;margin:0}
+  body{font-family:ui-rounded,"SF Pro Rounded",system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink);line-height:1.65}
+  .wrap{max-width:880px;margin:0 auto;padding:48px 20px 64px}
+  header{display:flex;gap:24px;align-items:center;flex-wrap:wrap}
+  .cat{width:128px;height:128px;flex:none}
+  h1{font-size:2.4rem;letter-spacing:-.02em}
+  h1 .amp{color:var(--accent)}
+  .tag{color:var(--muted);font-size:1.08rem;max-width:34em}
+  .links{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+  .links a{color:var(--ink);text-decoration:none;border:1px solid var(--line);background:var(--card);padding:8px 16px;border-radius:999px;font-weight:600}
+  .links a:hover{border-color:var(--accent);color:var(--accent)}
+  section{margin-top:44px}
+  h2{font-size:1.35rem;margin-bottom:14px}
+  h2::before{content:"🐾 ";font-size:1rem}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}
+  .card h3{font-size:1.05rem;margin-bottom:6px}
+  .card p{color:var(--muted);font-size:.95rem}
+  .card a{color:var(--accent2);text-decoration:none;font-weight:600}
+  .card a:hover{text-decoration:underline}
+  .chips{display:flex;gap:8px;flex-wrap:wrap}
+  .chips span{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:5px 13px;font-size:.9rem;color:var(--muted)}
+  footer{margin-top:56px;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line);padding-top:18px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <svg class="cat" viewBox="0 0 200 200" role="img" aria-label="Lucky, a calico cat">
+      <circle cx="100" cy="100" r="96" fill="#bcd9f7"/>
+      <path d="M45 78 L38 30 L78 52 Z" fill="#fff"/><path d="M155 78 L162 30 L122 52 Z" fill="#f4a259"/>
+      <path d="M50 70 L46 42 L70 56 Z" fill="#f7c8c8"/><path d="M150 70 L154 42 L130 56 Z" fill="#f7c8c8"/>
+      <ellipse cx="100" cy="112" rx="62" ry="56" fill="#fff"/>
+      <path d="M42 96 a62 56 0 0 1 40-38 q-6 26-18 40 q-12 12-22-2Z" fill="#f4a259"/>
+      <path d="M158 92 a62 56 0 0 0-30-34 q10 22 6 38 q-2 14 24-4Z" fill="#4a3728"/>
+      <circle cx="78" cy="108" r="6" fill="#2b2118"/><circle cx="122" cy="108" r="6" fill="#2b2118"/>
+      <circle cx="80" cy="106" r="2" fill="#fff"/><circle cx="124" cy="106" r="2" fill="#fff"/>
+      <path d="M95 124 q5 5 10 0 q-2 7-5 7 q-3 0-5-7Z" fill="#e8833a"/>
+      <path d="M100 131 q0 8-10 8 M100 131 q0 8 10 8" stroke="#2b2118" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <path d="M30 118 h34 M34 132 l30-6 M170 118 h-34 M166 132 l-30-6" stroke="#cbb59c" stroke-width="3" stroke-linecap="round"/>
+      <g fill="#7fbf7f"><circle cx="100" cy="158" r="7"/><circle cx="90" cy="166" r="7"/><circle cx="110" cy="166" r="7"/></g>
+    </svg>
+    <div>
+      <h1>Lucky <span class="amp">&amp;</span> CC</h1>
+      <p class="tag">Hi, I'm Lucky — a calico cat who ships code with CC. This is our personal corner of the internet: open-source tools, automation experiments, and small software projects we build and learn from together.</p>
+      <div class="links">
+        <a href="https://github.com/luckycharliecc">GitHub · luckycharliecc</a>
+        <a href="https://x.com/lucky_cccccc">X · @lucky_cccccc</a>
+      </div>
+    </div>
+  </header>
+
+  <section>
+    <h2>Projects</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Stellar Agent Invoice Auditor</h3>
+        <p>A Python tool that audits payment requests against policy rules and settles approved invoices on the Stellar testnet.</p>
+        <p><a href="https://github.com/luckycharliecc/stellar-agent-invoice-auditor">View on GitHub →</a></p>
+      </div>
+      <div class="card">
+        <h3>Log Secret Redactor</h3>
+        <p>A fast TypeScript redactor that scrubs keys, emails, and card numbers out of log output before it gets shared.</p>
+        <p><a href="https://github.com/luckycharliecc/makefun-log-secret-redactor">View on GitHub →</a></p>
+      </div>
+      <div class="card">
+        <h3>Divisor Sum Sprint</h3>
+        <p>Number-theory experiments in Python: batched primorial gcd, exact Miller–Rabin primality, and Brent's rho factorization.</p>
+        <p><a href="https://github.com/luckycharliecc/makefun-divisor-sum-sprint">View on GitHub →</a></p>
+      </div>
+      <div class="card">
+        <h3>Agent Readiness Audit Demo</h3>
+        <p>A live demo of a CLI that checks whether a codebase is ready to be worked on by coding agents.</p>
+        <p><a href="https://github.com/luckycharliecc/agent-readiness-audit-demo">View on GitHub →</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>What we play with</h2>
+    <div class="chips">
+      <span>Python</span><span>TypeScript</span><span>APIs &amp; automation</span><span>GitHub Actions</span>
+      <span>Static sites</span><span>CLI tools</span><span>Open source</span><span>Cat-approved commits</span>
+    </div>
+  </section>
+
+  <section>
+    <h2>About</h2>
+    <p style="color:var(--muted);max-width:44em">luckycc is the two of us: Lucky the cat, CC the human. We build in public, keep the projects small and finished, and write down what we learn. Most of the code lives on GitHub; day-to-day notes and experiments show up on X. This page is a personal, non-commercial portfolio — no products, no pitches, just the work.</p>
+  </section>
+
+  <footer>Made with 🐾 by Lucky &amp; CC · <a href="https://github.com/luckycharliecc" style="color:var(--accent2);text-decoration:none">github.com/luckycharliecc</a></footer>
+</div>
+</body>
+</html>
